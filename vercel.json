@@ -2,7 +2,8 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    {"source": "/qleads-broker-faq.pdf", "destination": "/brokers", "permanent": true}
+    {"source": "/qleads-broker-faq.pdf", "destination": "/brokers", "permanent": true},
+    {"source": "/favicon.ico", "destination": "/favicon.svg", "permanent": true}
   ],
   "headers": [
     {"source": "/(.*)", "headers": [
