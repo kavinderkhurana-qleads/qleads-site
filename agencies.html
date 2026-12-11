@@ -76,6 +76,30 @@
   },
   {
    "@type": "Service",
+   "name": "Qleads Basic plan",
+   "description": "For a single broker starting out",
+   "provider": {
+    "@id": "https://www.qleads.ai/#organization"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "United Arab Emirates"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": 200,
+    "priceCurrency": "AED",
+    "url": "https://www.qleads.ai/#pricing",
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": 200,
+     "priceCurrency": "AED",
+     "unitText": "month"
+    }
+   }
+  },
+  {
+   "@type": "Service",
    "name": "Qleads Starter plan",
    "description": "For a single broker or a small office",
    "provider": {
@@ -223,17 +247,31 @@
 </section>
 <section class="bgimg bg-bb bg-strong">
   <div class="wrap">
-    <div class="head center"><span class="k">Pricing</span><h2>AI WhatsApp agent plans and prices</h2><p>From a single broker to a full sales team. WhatsApp charges included. Every plan starts with 7 days free.</p></div>
-    <div class="plans3">
+    <div class="head center"><span class="k">Pricing</span><h2>AI WhatsApp agent plans and prices</h2><p>From a single broker to a full sales team. WhatsApp charges included from Starter up. Every plan starts with 7 days free.</p></div>
+    <div class="plans3 plans4">
+      <div class="card plan">
+        <h3>Basic</h3>
+        <div class="for">For a single broker starting out</div>
+        <div class="amt">AED 200 <small>a month</small></div>
+        <ul class="chk">
+          <li>1 WhatsApp number</li>
+          <li>AED 1.99 per conversation</li>
+          <li>Your own AI agent, in English and Arabic</li>
+          <li>Buyers sent to your WhatsApp</li>
+          <li>WhatsApp charges extra, at Meta's rates</li>
+        </ul>
+        <a class="btn btn-line" href="/#trial">Start 7 days free</a>
+      </div>
       <div class="card plan">
         <h3>Starter</h3>
-        <div class="for">For a single broker or a small office</div>
+        <div class="for">For a busy broker or a small office</div>
         <div class="amt">AED 300 <small>a month</small></div>
         <ul class="chk">
           <li>1 WhatsApp number</li>
           <li>AED 1 per conversation</li>
-          <li>Your own AI agent</li>
-          <li>Buyers sent to your WhatsApp</li>
+          <li>Your own AI agent, in the buyer's own language</li>
+          <li>Dubai market data and the project register</li>
+          <li>WhatsApp charges included</li>
         </ul>
         <a class="btn btn-line" href="/#trial">Start 7 days free</a>
       </div>
@@ -265,18 +303,21 @@
         <a class="btn btn-line" href="/#trial">Start 7 days free</a>
       </div>
     </div>
-    <p class="fine" style="text-align:center;font-size:14px;margin-top:20px">Starter is billed monthly. Essential and Professional are billed quarterly in advance. Every plan has a 3-month minimum after the trial.</p>
+    <p class="fine" style="text-align:center;font-size:14px;margin-top:20px">Basic and Starter are billed monthly. Essential and Professional are billed quarterly in advance. Every plan has a 3-month minimum after the trial.</p>
     <details class="cmp"><summary>Compare plans</summary>
       <div class="tw"><table>
-        <thead><tr><th scope="col">Plan</th><th scope="col">Starter</th><th scope="col">Essential</th><th scope="col">Professional</th></tr></thead>
+        <thead><tr><th scope="col">Plan</th><th scope="col">Basic</th><th scope="col">Starter</th><th scope="col">Essential</th><th scope="col">Professional</th></tr></thead>
         <tbody>
-        <tr><th scope="row">Monthly price</th><td>AED 300</td><td>AED 1,200</td><td>AED 2,500</td></tr>
-        <tr><th scope="row">WhatsApp numbers</th><td>1</td><td>Up to 2</td><td>Up to 4</td></tr>
-        <tr><th scope="row">Staff for handover</th><td>Your own WhatsApp</td><td>Up to 5 team members</td><td>Up to 10 team members</td></tr>
-        <tr><th scope="row">Conversations included</th><td>None</td><td>300 a month</td><td>800 a month</td></tr>
-        <tr><th scope="row">Each extra conversation</th><td>AED 1</td><td>AED 1</td><td>AED 1</td></tr>
-        <tr><th scope="row">Billing</th><td>Monthly</td><td>Quarterly in advance</td><td>Quarterly in advance</td></tr>
-        <tr><th scope="row">Minimum term</th><td>3 months after the trial</td><td>3 months after the trial</td><td>3 months after the trial</td></tr>
+        <tr><th scope="row">Monthly price</th><td>AED 200</td><td>AED 300</td><td>AED 1,200</td><td>AED 2,500</td></tr>
+        <tr><th scope="row">WhatsApp numbers</th><td>1</td><td>1</td><td>Up to 2</td><td>Up to 4</td></tr>
+        <tr><th scope="row">Staff for handover</th><td>Your own WhatsApp</td><td>Your own WhatsApp</td><td>Up to 5 team members</td><td>Up to 10 team members</td></tr>
+        <tr><th scope="row">Conversations included</th><td>None</td><td>None</td><td>300 a month</td><td>800 a month</td></tr>
+        <tr><th scope="row">Each extra conversation</th><td>AED 1.99</td><td>AED 1</td><td>AED 1</td><td>AED 1</td></tr>
+        <tr><th scope="row">Billing</th><td>Monthly</td><td>Monthly</td><td>Quarterly in advance</td><td>Quarterly in advance</td></tr>
+        <tr><th scope="row">Minimum term</th><td>3 months after the trial</td><td>3 months after the trial</td><td>3 months after the trial</td><td>3 months after the trial</td></tr>
+        <tr><th scope="row">WhatsApp charges</th><td>Extra, at Meta's rates</td><td>Included</td><td>Included</td><td>Included</td></tr>
+        <tr><th scope="row">Dubai market data</th><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+        <tr><th scope="row">Languages</th><td>English and Arabic</td><td>Buyer's own language</td><td>Buyer's own language</td><td>Buyer's own language</td></tr>
         </tbody>
       </table></div>
     </details>

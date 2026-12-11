@@ -15,13 +15,14 @@ Qleads is run by Middle East Integrated Technologies FZ-LLC, Ras Al Khaimah Econ
 
 - Q-Lead: AED 100 each
 - Q-Buyer: AED 500 each
-- Starter plan: AED 300 a month
+- Basic plan: AED 200 a month, AED 1.99 per conversation, WhatsApp charges extra, English and Arabic, no Dubai market data
+- Starter plan: AED 300 a month, AED 1 per conversation, WhatsApp charges included
 - Essential plan: AED 1,200 a month
 - Professional plan: AED 2,500 a month
 - Volume discounts on Q-Leads and Q-Buyers: 10% off at 10 a month, 15% at 15, 20% at 20.
 - Q-Leads and Q-Buyers are paid from a prepaid wallet. The first top-up is AED 500, then any amount in AED 100 steps. Credits never expire.
-- Starter is billed monthly. Essential and Professional are billed quarterly in advance. Every plan has a 3-month minimum after the trial.
-- WhatsApp charges are included in the plans.
+- Basic and Starter are billed monthly. Essential and Professional are billed quarterly in advance. Every plan has a 3-month minimum after the trial.
+- WhatsApp charges are included in Starter, Essential and Professional. On Basic they are extra, at Meta's rates.
 
 ## Free trial
 

@@ -232,6 +232,8 @@ footer a:hover{color:var(--gold-text)}
 /* pricing 3 */
 .plans3{display:grid;gap:18px;align-items:stretch}
 @media(min-width:960px){.plans3{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:640px){.plans4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.plans4{grid-template-columns:repeat(4,1fr);gap:14px}.plans4 .plan .amt{font-size:30px}}
 .plan{display:flex;flex-direction:column}
 .plan .btn{margin-top:auto}
 .plan ul.chk{margin-bottom:22px}
