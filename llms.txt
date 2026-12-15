@@ -47,6 +47,8 @@ Qleads serves real estate in the United Arab Emirates.
 - Terms for agencies: https://www.qleads.ai/terms-agencies
 - Terms for developers: https://www.qleads.ai/terms-developers
 - Privacy: https://www.qleads.ai/privacy
+- Refund and cancellation: https://www.qleads.ai/refunds
+- Contact: https://www.qleads.ai/contact
 
 ## Contact
 
