@@ -15,10 +15,10 @@ Qleads is run by Middle East Integrated Technologies FZ-LLC, Ras Al Khaimah Econ
 
 - Q-Lead: AED 100 each
 - Q-Buyer: AED 500 each
-- Pro plan: AED 200 a month, AED 2 per conversation, WhatsApp charges included, English and Arabic, no Dubai market data
-- Advance plan: AED 300 a month, AED 1 per conversation, WhatsApp charges included
-- MAX 5 plan: AED 1,200 a month, 300 conversations included, then AED 1 per conversation
-- MAX 10 plan: AED 2,500 a month, 800 conversations included, then AED 1 per conversation
+- Pro plan: AED 200 a month, AED 2 per conversation, WhatsApp charges included, the buyer's own language, Dubai market data and the project register
+- Advance plan: AED 300 a month, AED 1 per conversation, WhatsApp charges included, the same agent as Pro; costs less than Pro above 100 conversations a month
+- MAX 5 plan: AED 1,200 a month, 300 conversations included, then AED 1 per conversation; up to 2 numbers, staff hand-off to 5 team members, owner dashboard, daily report, listings upload, follow-ups
+- MAX 10 plan: AED 2,500 a month, 800 conversations included, then AED 1 per conversation; everything in MAX 5, up to 4 numbers and 10 team members, ad tracking and CRM link
 - Volume discounts on Q-Leads and Q-Buyers: 10% off at 10 a month, 15% at 15, 20% at 20.
 - Q-Leads and Q-Buyers are paid from a prepaid wallet. The first top-up is AED 500, then any amount in AED 100 steps. Credits never expire.
 - Pro and Advance are billed monthly. MAX 5 and MAX 10 are billed quarterly in advance. Every plan has a 3-month minimum after the trial.
